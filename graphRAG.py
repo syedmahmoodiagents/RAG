@@ -88,7 +88,7 @@ print("\nEntities:", list(graph.nodes))
 
 question = "In which city does the company employing Sara's project manager reside?"
 
-# 6. Identify relevant entities
+# Identify relevant entities
 
 prompt = f"""
 Identify entities relevant to the question
